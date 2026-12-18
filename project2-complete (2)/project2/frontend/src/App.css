@@ -1,0 +1,25 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f4f6f9; color: #1e293b; }
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 18vw; min-width: 200px; background: #0f172a; color: #fff; padding: 2vh 1.5vw; display: flex; flex-direction: column; gap: 1vh; }
+.user-badge { font-size: 0.85rem; background: #1e293b; padding: 1vh 1vw; border-radius: 6px; margin-bottom: 1.5vh; }
+.sidebar button { background: transparent; color: #cbd5e1; border: none; text-align: left; padding: 1.2vh 1vw; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.sidebar button.active, .sidebar button:hover { background: #2563eb; color: #fff; }
+.sidebar .logout { margin-top: auto; background: #dc2626; color: #fff; text-align: center; }
+.content { flex: 1; padding: 3vh 3vw; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1.5vw; margin-bottom: 3vh; }
+.card { background: #fff; padding: 2vh 1.5vw; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+.card strong { font-size: 1.6rem; color: #2563eb; margin-top: 0.5vh; }
+.inline-form, .action-row { display: flex; flex-wrap: wrap; gap: 1vw; margin-bottom: 2vh; }
+input, select { padding: 1vh 0.8vw; border: 1px solid #cbd5e1; border-radius: 6px; }
+button { padding: 1vh 1.2vw; background: #2563eb; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; }
+button.danger { background: #dc2626; margin-left: 0.4vw; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+th, td { padding: 1.2vh 1vw; text-align: left; border-bottom: 1px solid #e2e8f0; }
+th { background: #f8fafc; }
+.auth-container { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.auth-card { background: #fff; padding: 4vh 3vw; border-radius: 10px; width: 90%; max-width: 400px; display: flex; flex-direction: column; gap: 1.5vh; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.switch-link { color: #2563eb; cursor: pointer; text-align: center; font-size: 0.9rem; }
+.banner { background: #dbeafe; color: #1e40af; padding: 1vh 1vw; border-radius: 6px; margin-bottom: 2vh; }
+.bar-row { display: flex; align-items: center; gap: 1vw; margin-bottom: 1vh; }
+.bar-fill { background: #2563eb; color: #fff; padding: 0.4vh 0.8vw; border-radius: 4px; }
